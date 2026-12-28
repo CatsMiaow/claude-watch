@@ -1,0 +1,4 @@
+/* The keys in the code are the English text. Only what the CLI words differently from the panel is listed here. */
+"permission prompt" = "permission";
+"input needed" = "question";
+"dialog open" = "dialog";

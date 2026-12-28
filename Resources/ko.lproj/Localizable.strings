@@ -1,0 +1,39 @@
+/* Session states */
+"Working" = "작업 중";
+"Needs input" = "입력 필요";
+"Completed" = "완료";
+"Failed" = "실패";
+"Stopped" = "종료";
+"%@ (process exited)" = "%@ (프로세스 종료)";
+
+/* What a session waits for, as the CLI words it */
+"permission prompt" = "권한 요청";
+"input needed" = "질문";
+"sandbox request" = "샌드박스 요청";
+"worker request" = "워커 요청";
+"dialog open" = "대화상자";
+
+/* Rows */
+"Open in VS Code: %@" = "VS Code에서 열기: %@";
+"Remote Control is on" = "Remote Control 켜짐";
+"Copy name: %@" = "이름 복사: %@";
+"No sessions running" = "실행 중인 세션 없음";
+"All done (%lld)" = "모두 완료, 세션 %lld개";
+
+/* Buttons */
+"Refresh now" = "지금 새로고침";
+"Show session names" = "세션 이름 보기";
+"Hide session names" = "세션 이름 숨기기";
+"Show details" = "상세 펼치기";
+"Hide details" = "상세 접기";
+"Collapse" = "접기";
+"Expand" = "펼치기";
+
+/* Weekly usage */
+"Weekly usage %lld%%, resets in %@ (%@)" = "주간 사용량 %lld%%, 초기화까지 %@ (%@)";
+"The tick on the bar is how far the week has gone. Read at %@" = "막대의 눈금은 7일 중 지금 위치, %@ 기준";
+
+/* Errors */
+"Refresh failed: %@" = "갱신 실패: %@";
+"claude executable not found" = "claude 실행 파일을 찾지 못함";
+"claude agents --json failed" = "claude agents --json 실패";
